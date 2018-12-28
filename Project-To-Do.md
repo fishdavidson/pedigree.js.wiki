@@ -13,11 +13,16 @@ Welcome to the pedigree.js wiki!
 - [ ] Remove extra context
 - [ ] Remove extra canvas element
 - [ ] More common names
+- [ ] Create footer module
 - [ ] Constrain major elements inside containers
   - [ ] Header
   - [ ] Main Pedigree Chart
   - [ ] Sibling Diagram
+  - [ ] Footer
 - [ ] Blank Chart Function
 - [ ] Add desired year to header
 - [ ] Add year-tracking function to calculate dates
 - [ ] Party upon release
+
+## Other miscellaneous tasks and features for later releases
+- [ ] Reporting of various important events in the last 2-5 years (deaths, immigration, wealth changes, etc)
