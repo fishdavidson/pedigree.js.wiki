@@ -2,6 +2,8 @@ Welcome to the pedigree.js wiki!
 
 ## To-do For 1.0.0 Release
 - [ ] Make the project pretty with CSS
+- [ ] Multiline write functions
+- [ ] Unknown parentage
 - [ ] Add proper functionality to control panel
 - [ ] More information on pedigree icon
   - [ ] Birth year
