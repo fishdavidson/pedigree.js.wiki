@@ -1,4 +1,4 @@
-Welcome to the pedigree.js wiki!
+This is a to-do list and a roadmap of potential features that will be implemented into pedigree.js
 
 ## To-do For 1.0.0 Release
 - [ ] Make the project pretty with CSS
@@ -14,6 +14,7 @@ Welcome to the pedigree.js wiki!
 - [ ] Remove extra canvas element
 - [ ] More common names
 - [ ] Create footer module
+- [ ] Gestational and minimum time between pregnancy modifiers
 - [ ] Constrain major elements inside containers
   - [ ] Header
   - [ ] Main Pedigree Chart
@@ -26,3 +27,4 @@ Welcome to the pedigree.js wiki!
 
 ## Other miscellaneous tasks and features for later releases
 - [ ] Reporting of various important events in the last 2-5 years (deaths, immigration, wealth changes, etc)
+- [ ] Half- and step- siblings
