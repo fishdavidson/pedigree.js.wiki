@@ -2,12 +2,12 @@ This is a to-do list and a roadmap of potential features that will be implemente
 
 ## To-do For 1.0.0 Release
 - [ ] Make the project pretty with CSS
-- [ ] Multiline write functions
+- [x] Multiline write functions
 - [ ] Unknown parentage
 - [ ] Add proper functionality to control panel
-- [ ] More information on pedigree icon
-  - [ ] Birth year
-  - [ ] Death year
+- [x] More information on pedigree icon
+  - [x] Birth year
+  - [x] Death year
   - [ ] Cause of death if notable
 - [ ] Sibling functionality
 - [x] Remove extra context
