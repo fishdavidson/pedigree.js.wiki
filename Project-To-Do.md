@@ -10,9 +10,10 @@ This is a to-do list and a roadmap of potential features that will be implemente
   - [ ] Death year
   - [ ] Cause of death if notable
 - [ ] Sibling functionality
-- [ ] Remove extra context
-- [ ] Remove extra canvas element
+- [x] Remove extra context
+- [x] Remove extra canvas element
 - [ ] More common names
+- [x] Add canvas container margins
 - [ ] Create footer module
 - [ ] Gestational and minimum time between pregnancy modifiers
 - [ ] Constrain major elements inside containers
@@ -20,9 +21,9 @@ This is a to-do list and a roadmap of potential features that will be implemente
   - [ ] Main Pedigree Chart
   - [ ] Sibling Diagram
   - [ ] Footer
-- [ ] Blank Chart Function
-- [ ] Add desired year to header
-- [ ] Add year-tracking function to calculate dates
+- [x] Blank Chart Function
+- [x] Add desired year to header
+- [x] Add year-tracking function to calculate dates
 - [ ] Party upon release
 
 ## Other miscellaneous tasks and features for later releases
