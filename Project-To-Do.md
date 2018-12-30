@@ -14,13 +14,13 @@ This is a to-do list and a roadmap of potential features that will be implemente
 - [x] Remove extra canvas element
 - [ ] More common names
 - [x] Add canvas container margins
-- [ ] Create footer module
+- [x] Create footer module
 - [ ] Gestational and minimum time between pregnancy modifiers
-- [ ] Constrain major elements inside containers
-  - [ ] Header
-  - [ ] Main Pedigree Chart
-  - [ ] Sibling Diagram
-  - [ ] Footer
+- [x] Constrain major elements inside containers
+  - [x] Header
+  - [x] Main Pedigree Chart
+  - [x] Sibling Diagram
+  - [x] Footer
 - [x] Blank Chart Function
 - [x] Add desired year to header
 - [x] Add year-tracking function to calculate dates
