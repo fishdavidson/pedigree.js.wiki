@@ -4,7 +4,7 @@ This is a to-do list and a roadmap of potential features that will be implemente
 - [ ] Make the project pretty with CSS
 - [x] Multiline write functions
 - [ ] Unknown parentage
-- [ ] Add proper functionality to control panel
+- [x] Add proper functionality to control panel
 - [x] More information on pedigree icon
   - [x] Birth year
   - [x] Death year
@@ -29,3 +29,4 @@ This is a to-do list and a roadmap of potential features that will be implemente
 ## Other miscellaneous tasks and features for later releases
 - [ ] Reporting of various important events in the last 2-5 years (deaths, immigration, wealth changes, etc)
 - [ ] Half- and step- siblings
+- [ ] Code cleanup and commenting
